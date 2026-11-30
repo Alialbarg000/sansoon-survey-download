@@ -1,8 +1,8 @@
 {
-  "version": "1.2.37",
+  "version": "1.2.39",
   "notes": "Bug fixes and PDF export improvements.",
-  "url": "https://github.com/Alialbarg000/sansoon-survey-download/releases/download/1.2.37/Setup.exe",
-  "sha256": "c4589554c1a3a7a720587cdf27946b244d1da9998277f868f13dd5a8045c5448",
+  "url": "https://github.com/Alialbarg000/sansoon-survey-download/releases/download/1.2.39/Setup.exe",
+  "sha256": "a046db993a1bca12c2060930eda7376e8f6dfab3971d15292b4f1e85097eac55",
   "size": 84523008,
   "mandatory": false
 }
